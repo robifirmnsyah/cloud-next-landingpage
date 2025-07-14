@@ -1,6 +1,7 @@
 import Header from '@/components/header';
 import Hero from '@/components/hero';
 import WhyAttend from '@/components/why-attend';
+import Sponsors from '@/components/sponsors';
 import AgentDevDay from '@/components/agent-dev-day';
 import FAQ from '@/components/faq';
 import Speakers from '@/components/speakers';
@@ -16,6 +17,7 @@ export default function Home() {
       <main className="flex-grow">
         <Hero />
         <WhyAttend />
+        <Sponsors />
         <Speakers />
         <AgentDevDay />
         <FAQ />
